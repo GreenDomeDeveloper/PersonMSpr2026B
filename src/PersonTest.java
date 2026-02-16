@@ -7,7 +7,7 @@ public class PersonTest {
         System.out.println(two);
 
         one.setName("Sue Cook");
-        one.setAge(65);
+        one.setAge(-65);
 
         System.out.println(one);
 

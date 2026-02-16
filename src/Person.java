@@ -23,7 +23,9 @@ public class Person {
     }
 
     public void setAge(int age) {
-        this.age = age;
+        if (isValidAge(age)){
+            this.age = age;
+        } 
     }
 
     public String getName() {
@@ -39,4 +41,12 @@ public class Person {
     }
 
     //Add private helper
+
+    private boolean isValidAge(int age){
+        if (age >= 0){
+            return true;
+        } else {
+            return false;
+        }
+    }
 }
